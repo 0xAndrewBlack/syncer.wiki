@@ -1,4 +1,4 @@
-# Welcome to the `issue-bot` wiki!
+# Welcome to the wiki of `Syncer™️`!
 
 > If you are looking for more info about the project or even better you want to learn more about it through the documentation, you are at the right place.
 
